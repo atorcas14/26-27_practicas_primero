@@ -33,5 +33,6 @@ function cuerpo()
     <a href="../relacion7/index.php">Relacion 7</a> <br><br>
     <a href="./pruebaficheros.php">Prueba ficheros</a> <br><br>
     <a href="./pruebacookie.php">Prueba cookies</a> <br><br>
+    <a href="./prueba_bd.php">Prueba base de datos</a> <br><br>
 <?php
 }
