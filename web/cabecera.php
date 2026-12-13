@@ -28,6 +28,9 @@ spl_autoload_register(function ($clase){
         }
 });
 
+$acl = new ACLBD();
+$acceso = new acceso_bd;
+
 include(RUTABASE."/aplicacion/plantilla/plantilla.php");
 
 //creo todos los objetos que necesita mi aplicación
